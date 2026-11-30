@@ -80,7 +80,8 @@
     "vercel@claude-plugins-official": true,
     "warp@claude-code-warp": true,
     "paper-desktop@paper": true,
-    "expo@claude-plugins-official": true
+    "expo@claude-plugins-official": true,
+    "cloudflare@cloudflare": true
   },
   "extraKnownMarketplaces": {
     "swift-ios-skills": {
@@ -99,6 +100,12 @@
       "source": {
         "source": "github",
         "repo": "paper-design/agent-plugins"
+      }
+    },
+    "cloudflare": {
+      "source": {
+        "source": "github",
+        "repo": "cloudflare/skills"
       }
     }
   },
