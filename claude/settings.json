@@ -81,7 +81,8 @@
     "warp@claude-code-warp": true,
     "paper-desktop@paper": true,
     "expo@claude-plugins-official": true,
-    "cloudflare@cloudflare": true
+    "cloudflare@cloudflare": true,
+    "1password@anthropic-plugin-directory": true
   },
   "extraKnownMarketplaces": {
     "swift-ios-skills": {

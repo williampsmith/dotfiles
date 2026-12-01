@@ -9,10 +9,14 @@ brew "e2b"
 brew "ffmpeg"
 # Command-line tools for fly.io services
 brew "flyctl"
+# Command-line fuzzy finder written in Go
+brew "fzf"
 # GitHub command-line tool
 brew "gh"
 # Syntax-highlighting pager for git and diff output
 brew "git-delta"
+# Tool that can switch between kubectl contexts easily and create aliases
+brew "kubectx"
 # Fast, disk space efficient package manager
 brew "pnpm"
 # Object-relational database system
@@ -31,9 +35,14 @@ brew "whisper.cpp"
 brew "xcodegen"
 # Process YAML, JSON, XML, CSV and properties documents from the CLI
 brew "yq"
+# Command-line interface for 1Password
+cask "1password-cli"
 # App to build and share containerised applications and microservices
 cask "docker-desktop"
+# JetBrains Mono patched with Nerd Fonts developer icons
 cask "font-jetbrains-mono-nerd-font"
+# Set of tools to manage resources and applications hosted on Google Cloud
+cask "gcloud-cli"
 # OpenJDK distribution from Azul
 cask "zulu@21"
 vscode "github.copilot"
