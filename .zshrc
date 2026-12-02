@@ -101,3 +101,7 @@ export PATH="$HOME/.local/bin:$PATH"
 source "$HOME/.railway/env"
 # <<< railway initialize <<<
 export PATH=$PATH:$HOME/.maestro/bin
+
+
+# Added by Antigravity CLI installer
+export PATH="/Users/williampsmith/.local/bin:$PATH"
