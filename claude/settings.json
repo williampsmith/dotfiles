@@ -115,7 +115,7 @@
   "modelSettings": {
     "claude-opus-5-5": {
       "effortLevel": "high",
-      "autoCompactWindow": 800000
+      "autoCompactWindow": 700000
     }
   },
   "skipWorkflowUsageWarning": true,
