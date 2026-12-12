@@ -1,4 +1,6 @@
 tap "supabase/tap"
+# Download with resuming and segmented downloading
+brew "aria2"
 # Dependency manager for Cocoa projects
 brew "cocoapods"
 # Open-source, cross-platform JavaScript runtime environment
@@ -43,6 +45,8 @@ cask "docker-desktop"
 cask "font-jetbrains-mono-nerd-font"
 # Set of tools to manage resources and applications hosted on Google Cloud
 cask "gcloud-cli"
+# System monitor for the menu bar
+cask "stats"
 # OpenJDK distribution from Azul
 cask "zulu@21"
 vscode "github.copilot"
