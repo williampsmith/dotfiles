@@ -1,6 +1,8 @@
 tap "supabase/tap"
 # Download with resuming and segmented downloading
 brew "aria2"
+# Cloudflare Tunnel client (formerly Argo Tunnel)
+brew "cloudflared"
 # Dependency manager for Cocoa projects
 brew "cocoapods"
 # Open-source, cross-platform JavaScript runtime environment
@@ -56,4 +58,5 @@ vscode "supabase.vscode-supabase-extension"
 cargo "cargo-nextest"
 uv "tools-registry[proxy]"
 npm "cf"
+npm "happy-coder"
 npm "langfuse-cli"
