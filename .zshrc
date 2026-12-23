@@ -105,3 +105,11 @@ export PATH=$PATH:$HOME/.maestro/bin
 
 # Added by Antigravity CLI installer
 export PATH="/Users/williampsmith/.local/bin:$PATH"
+
+# bun completions
+[ -s "/Users/williampsmith/.bun/_bun" ] && source "/Users/williampsmith/.bun/_bun"
+
+# bun
+export BUN_INSTALL="$HOME/.bun"
+export PATH="$BUN_INSTALL/bin:$PATH"
+alias claude='claude --channels plugin:telegram@claude-plugins-official'

@@ -24,6 +24,8 @@ should_dim_inactive_panes = true
 enabled = true
 display_granularity = "panes"
 view_mode = "compact"
+primary_info = "command"
+compact_subtitle = "branch"
 
 [account]
 is_settings_sync_enabled = true

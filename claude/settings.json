@@ -1,4 +1,5 @@
 {
+  "model": "opus",
   "hooks": {
     "UserPromptSubmit": [
       {
@@ -82,7 +83,8 @@
     "expo@claude-plugins-official": true,
     "cloudflare@cloudflare": true,
     "1password@anthropic-plugin-directory": true,
-    "linear@anthropic-plugin-directory": true
+    "linear@anthropic-plugin-directory": true,
+    "telegram@claude-plugins-official": true
   },
   "extraKnownMarketplaces": {
     "swift-ios-skills": {
@@ -111,6 +113,13 @@
     }
   },
   "effortLevel": "xhigh",
+  "modelSettings": {
+    "claude-opus-5-5": {
+      "effortLevel": "high",
+      "autoCompactWindow": 700000
+    }
+  },
+  "skipWorkflowUsageWarning": true,
   "theme": "dark",
   "agentPushNotifEnabled": true,
   "autoMode": {
@@ -146,12 +155,5 @@
       "routine under src/dev/ and src/app/dev/ (dev-only tooling excluded from release bundles) within this repo"
     ]
   },
-  "voiceEnabled": true,
-  "modelSettings": {
-    "claude-opus-5-5": {
-      "effortLevel": "high",
-      "autoCompactWindow": 700000
-    }
-  },
-  "skipWorkflowUsageWarning": true
+  "voiceEnabled": true
 }
